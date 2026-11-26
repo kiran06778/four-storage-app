@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Reports <small>(Azure Files share)</small></h2>
+<table>
+  <tr><th>File</th><th>Size (bytes)</th></tr>
+  {% for f in files %}
+  <tr><td><a href="/reports/{{ f.name }}">{{ f.name }}</a></td><td>{{ f.size }}</td></tr>
+  {% else %}<tr><td colspan="2">No reports yet.</td></tr>{% endfor %}
+</table>
+{% endblock %}

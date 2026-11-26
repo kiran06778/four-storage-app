@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Upload a submission</h2>
+<p>Stored in <b>Blob</b>, tracked in <b>Table</b>, processed via <b>Queue</b>, report written to <b>File share</b>.</p>
+<form method="post" enctype="multipart/form-data">
+  <label>Name<input name="name" required></label>
+  <label>USN<input name="usn" required></label>
+  <label>File<input type="file" name="file" required></label>
+  <button type="submit">Upload</button>
+</form>
+{% endblock %}

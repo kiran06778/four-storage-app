@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Queue status <small>(Queue storage)</small></h2>
+<p>Approximate messages waiting: <b>{{ count }}</b></p>
+<h3>Next messages</h3>
+<ul>{% for m in peek %}<li><code>{{ m }}</code></li>{% else %}<li>Queue is empty.</li>{% endfor %}</ul>
+{% endblock %}
