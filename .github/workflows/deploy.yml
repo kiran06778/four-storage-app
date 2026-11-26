@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 env:
-  APP_NAME: storage-tracker-181   # change if your Web App name differs
+  APP_NAME: torage-tracker-181   # change if your Web App name differs
 
 jobs:
   build-test:
